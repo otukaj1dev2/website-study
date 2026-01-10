@@ -1,0 +1,22 @@
+div{
+  background-color: aqua;
+}
+
+span{
+  background-color: orange;
+}
+
+.block-1{
+  width: 200px;
+  height: 50px;
+  padding: 20px;
+  /* margin: 20px; */
+}
+
+.inline-1{
+  width: 200px;
+  height: 50px;
+  padding: 20px;
+  /* margin: 20px; */
+  display: inline-block;
+}

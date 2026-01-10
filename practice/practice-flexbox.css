@@ -1,0 +1,72 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+
+.items{
+  display: flex;
+  /* flex-direction: row; デフォルト */
+  /* justify-content: flex-start; デフォルト 左揃え */
+  
+/* 右揃え */
+  /* justify-content: flex-end;  */
+
+/* 中央ぞろえ */
+  /* justify-content: center;  */
+
+/*均等割り*/
+  justify-content: space-around; 
+
+/* 両端を端＋均等割り */
+  /* justify-content: space-between;  */
+  
+/* 並び順３，２，１ */
+  /* flex-direction: row-reverse */
+
+/* 縦になる */
+  /* flex-direction: column; */
+
+/* 縦になって反転 */
+  /* flex-direction: column-reverse; */
+
+/* デフォルトは折り返さない でつぶれる*/
+  /* flex-wrap: nowrap; */
+
+/* 折り返す */
+  flex-wrap: wrap;
+
+  background-color: gray;
+  height: 700px;
+
+  /* 決めた高さの中で上から */
+  /* align-items: flex-start; */
+
+  /* 決めた高さの中の中央 */
+  align-items: center;
+
+  /* 決めた高さの中で下から */
+  /* align-items: flex-end; */
+
+  gap: 30px;
+}
+
+.item{
+  width: 300px;
+  height: 300px;
+  /* margin: 30px; */
+  /* margin-right: 30px; */
+}
+
+/* .item:last-child{
+  margin-right: 0;
+} */
+
+.item01{
+  background-color: red;
+}
+.item02{
+  background-color: blue;
+}
+.item03{
+  background-color: green;
+}

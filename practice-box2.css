@@ -1,0 +1,26 @@
+* {
+   margin: 0;
+   padding: 0;
+}
+
+.box1 {
+  background-color: rgb(84, 173, 91);
+}
+
+.box2
+{
+  background-color: rgb(91, 177, 177);
+  /* contentbox */
+  width: 200px;
+  height: 200px;
+  padding: 20px;
+  margin: 30px;
+  /* margin-bottom: 20px; */
+  border: 5px solid black;
+  box-sizing: border-box;
+}
+
+.box3 {
+  background-color: rgb(206, 81, 59);
+  /* margin-top: 20px; */
+}

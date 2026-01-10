@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.box1 {
+  background-color: #cbe05d;
+  margin-bottom: 10px;
+}
+
+.box2
+{
+  background-color: #0891b2;
+  width: 200px;
+  height: 200px;
+  padding: 30px;
+  border: 5px solid black;
+  margin: 20px;
+  box-sizing: border-box;
+}
+
+.box3 {
+  background-color: #f07dd9;
+}
